@@ -65,9 +65,16 @@ fact sheet.
 
 Dead Position's media are made by the game itself (`art/store/media.py` in
 its repo), and the finished files live in the same Drive under
-`Store Media/Dead Position`. Its kit holds copies of those under kit names,
-and its page here uses the JPG screenshots from `screenshots/jpg/`, the cover
-from `itch/`, and the logo, hero and main capsule from `steam/`.
+`Store Media/Dead Position`. Its kit holds copies of those under kit names:
+the PNG screenshots (`Screenshots/DeadPosition_<NN>_<name>.png`), the itch.io
+GIFs (`GIFs/DeadPosition_GIF_<NN>_<name>.gif`), the Steam description's clips
+(`Clips (MP4)/DeadPosition_Clip_<NN>_<name>.mp4`) and the demo trailer
+(`Dead Position - Demo Trailer (1080p60).mp4`). Its page here uses the JPG
+screenshots from `screenshots/jpg/` (with a 640x360 WebP thumbnail each), the
+cover from `itch/`, and the logo, hero and main capsule from `steam/`. The key
+art and capsules are the codev's (11 November 2026), which the Steam page
+shows, so a remake of the store media changes the screenshots, GIFs and clips
+here but not the art.
 
 When a game changes (a new update, new screenshots, a new trailer), change
 its page by hand like the rest of the site, and drop the new files into its
